@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bianca Alves</title>
+  <link rel="stylesheet" href="style.css">
+ <script src="site.js" defer></script>
+</head>
+<body>
+  <section id="fundo">
+    <img src="img/sol.png" alt="Sol" class="sol" id="toggle-theme">
+
+    <header class="cabecario">
+      <a href="#Sobre" class="SobreMim">Sobre Mim</a>
+      <a href="#Habilidades" class="Habilidades">Habilidades</a>
+      <a href="#Projetos" class="Projetos">Projetos</a>
+      <a href="#contato" class="Contato">Contato</a>
+      <button class="Curriculo" id="btnBaixar">Currículo</button>
+    </header>
+
+    <main class="Bianca">
+      <h1>Oi! Eu sou<br>Bianca Alves</h1>
+      <div class="stars">
+        <span class="star s1">★</span>
+        <span class="star s2">★</span>
+        <span class="star s3">★</span>
+      </div>
+    </main>
+  </section>
+
+  <section class="SM" id="Sobre">
+    <div class="corte"></div>
+    <hr class="linha">
+     <div style="height: 50px;"></div> <!-- espaço para rolar -->
+   <h1 class="Mim type-on-scroll">Sobre Mim</h1>
+    <div style="height: 50px;"></div> <!-- espaço para continuar rolando -->
+    <div class="texto">
+      <p>Sou apaixonada por tecnologia, design e inovação. Gosto de transformar ideias em projetos criativos e funcionais, explorando novas formas de aprender e crescer na área de desenvolvimento web.</p>
+      <p>Atualmente estudo e pratico HTML, CSS, JavaScript e ferramentas de design como Figma, buscando unir estética e funcionalidade em cada projeto.</p>
+    </div>
+    <img src="img/foto.png" class="foto" alt="Foto Bianca">
+  </section>
+
+  <section class="secao-habilidades" id="Habilidades">
+     <div style="height: 50px;"></div> <!-- espaço para rolar -->
+   <h2 class="titulo-animado">Habilidades</h2>
+ <div style="height: 50px;"></div> <!-- espaço para continuar rolando -->
+    <div class="botoes">
+      <div class="botao">Pacote Office</div>
+      <div class="botao">HTML</div>
+      <div class="botao">CSS</div>
+      <div class="botao">JavaScript</div>
+      <div class="botao">Figma</div>
+      <div class="botao">Terminal</div>
+      <div class="botao">SQL</div>
+      <div class="botao">C#</div>
+    </div>
+  </section>
+
+  <section class="pro" id="Projetos">
+    <div style="height: 50px;"></div> <!-- espaço para rolar -->
+
+<h3 class="digita">Projetos</h3>
+
+<div style="height: 50px;"></div> <!-- espaço para continuar rolando -->
+    <div class="projetos-grid">
+      <a href="https://bia-lb.github.io/1-Site-Belara/" target="_blank">
+        <img src="img/image 4.png" alt="Projeto 1">
+      </a>
+      <a href="https://bia-lb.github.io/2-Site-BITMAP/" target="_blank">
+        <img src="img/image 1.png" alt="Projeto 2">
+      </a>
+      <a href="https://bia-lb.github.io/1-Site-Belara/" target="_blank">
+        <img src="img/image 2.png" alt="Projeto 3">
+      </a>
+      <a href="https://bia-lb.github.io/Site-Skin-Care2etapa/" target="_blank">
+        <img src="img/image 5.png" alt="Projeto 4">
+      </a>
+    </div>
+  </section>
+
+  <section id="contato">
+    <hr id="linha2">
+    <div style="height: 100px;"></div> <!-- espaço para rolar -->
+
+    <h4 id="texto">Contato</h4>
+  
+    <div style="height: 100px;"></div> <!-- espaço para continuar rolando -->
+    <div class="cont">
+      <form id="contact-form" autocomplete="off">
+        <label for="name">Nome</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome" required />
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+        <label for="message">Mensagem</label>
+        <textarea id="message" name="message" placeholder="Envie-me uma mensagem" required></textarea>
+        <button type="submit">ENVIAR</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    Bianca - 2025
+  </footer>
+</body>
+</html>
